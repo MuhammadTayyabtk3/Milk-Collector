@@ -1,0 +1,5 @@
+{
+  "name": "Milk Collector",
+  "description": "A personal daily milk tracking application to record milk collected from different houses and calculate total milk and payment.",
+  "requestFramePermissions": []
+}
